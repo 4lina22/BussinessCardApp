@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Vizitinė kortelė</string>
+    <string name="name">Alina S.</string>
+    <string name="role">Grafikos dizainerė</string>
+    <string name="contact_me">Susisiekti</string>
+    <string name="cv">CV</string>
+    <string name="portfolio">Portfolio</string>
+</resources>
